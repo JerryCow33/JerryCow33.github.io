@@ -317,15 +317,9 @@
 	background-size: cover;                      /* <------ */
     background-repeat: no-repeat;
     background-position: top center;
-	transform:scaleX(-1);
 	display:flex;
 	flex-direction: column;
 	justify-content: center;
-	align-items: end;
-
-	& * {
-		transform:scaleX(-1);
-	}
 }
 
 .torrp_title, .torrp_feat {
